@@ -1,0 +1,479 @@
+[
+  {
+    "id": "mod_01",
+    "code": "INTRO",
+    "title": "Introdução e Base Legal",
+    "description": "História do consórcio no Brasil, marco legal e regulamentação",
+    "order": 1,
+    "track": "fundamentos",
+    "topics": [
+      {
+        "id": "topic_01_01",
+        "code": "HISTORIA",
+        "title": "História do Consórcio no Brasil",
+        "content": "O consórcio chegou ao Brasil em 1962. A Associação Brasileira de Administradoras de Consórcios (ABAC) foi criada para representar o setor. A Lei 11.795/2008 regulamentou os consórcios, e o Banco Central do Brasil (BACEN) é o órgão responsável pela fiscalização.",
+        "order": 1
+      },
+      {
+        "id": "topic_01_02",
+        "code": "LEGAL",
+        "title": "Marco Legal e Regulamentação",
+        "content": "**Lei 11.795/2008**: Regulamenta os consórcios públicos e privados.\n\n**BACEN**: Fiscaliza e autoriza as administradoras de consórcio.\n\n**ABAC**: Associação que representa o setor e estabelece boas práticas.\n\n**Importante**: Toda administradora deve estar autorizada pelo BACEN para operar.",
+        "order": 2
+      }
+    ]
+  },
+  {
+    "id": "mod_02",
+    "code": "CONCEITOS",
+    "title": "Conceitos Fundamentais",
+    "description": "Grupo, Cota, Assembleia e outros termos essenciais",
+    "order": 2,
+    "track": "fundamentos",
+    "topics": [
+      {
+        "id": "topic_02_01",
+        "code": "GRUPO",
+        "title": "Grupo de Consórcio",
+        "content": "O **Grupo** é o conjunto de consorciados que participam de um mesmo consórcio, com características similares (mesmo bem, mesmo prazo, mesmo valor).\n\nExemplo: Grupo 708 - Imóvel Premium com parcelas de R$ 1.000,00 e prazo de 180 meses.",
+        "order": 1
+      },
+      {
+        "id": "topic_02_02",
+        "code": "COTA",
+        "title": "Cota de Consórcio",
+        "content": "A **Cota** é a participação do consorciado no grupo. Cada cota representa uma unidade de participação.\n\n- Um consorciado pode ter mais de uma cota no mesmo grupo\n- Cada cota tem direito a um bem\n- A contemplação é por cota, não por consorciado",
+        "order": 2
+      },
+      {
+        "id": "topic_02_03",
+        "code": "ASSEMBLEIA",
+        "title": "Assembleia Geral",
+        "content": "A **Assembleia Geral** é a reunião dos consorciados para:\n\n- Aprovar o regimento interno do grupo\n- Decidir sobre questões importantes do grupo\n- Eleger representantes\n\n**Importante**: As decisões da assembleia são vinculantes para todos os consorciados.",
+        "order": 3
+      }
+    ]
+  },
+  {
+    "id": "mod_03",
+    "code": "PARCELAS",
+    "title": "Parcelas e Composição",
+    "description": "Fundo Comum, Taxa de Administração, Fundo de Reserva e Seguro Prestamista",
+    "order": 3,
+    "track": "fundamentos",
+    "topics": [
+      {
+        "id": "topic_03_01",
+        "code": "COMPOSICAO",
+        "title": "Composição da Parcela",
+        "content": "A parcela do consórcio é composta por:\n\n1. **Fundo Comum**: Valor destinado à contemplação\n2. **Taxa de Administração**: Remuneração da administradora\n3. **Fundo de Reserva**: Reserva para cobrir inadimplências\n4. **Seguro Prestamista**: Seguro que cobre o saldo devedor em caso de morte ou invalidez\n\n**Regra**: O valor da parcela é fixo durante todo o prazo do consórcio, exceto por reajustes conforme índice aplicável.",
+        "order": 1
+      },
+      {
+        "id": "topic_03_02",
+        "code": "PAGAMENTO",
+        "title": "Regras de Pagamento",
+        "content": "**Vencimento**: Geralmente no mesmo dia do mês da adesão\n\n**Atraso**: Conforme regra do grupo, pode haver multa e juros\n\n**Suspensão**: Em caso de inadimplência, o consorciado pode ter a cota suspensa\n\n**Importante**: O pagamento em dia é essencial para manter os direitos na contemplação.",
+        "order": 2
+      }
+    ]
+  },
+  {
+    "id": "mod_04",
+    "code": "LANCES",
+    "title": "Lances: Conceito e Tipos",
+    "description": "Tipos de lances e regras de aplicação",
+    "order": 4,
+    "track": "lances",
+    "topics": [
+      {
+        "id": "topic_04_01",
+        "code": "CONCEITO",
+        "title": "O que é um Lance",
+        "content": "O **Lance** é um valor oferecido pelo consorciado para antecipar sua contemplação.\n\n- O lance é descontado do crédito total\n- Quanto maior o lance, maior a chance de contemplação\n- O lance pode ser oferecido em qualquer assembleia\n\n**Exemplo**: Se o crédito é R$ 200.000 e o consorciado oferece lance de R$ 50.000, o saldo devedor será R$ 150.000.",
+        "order": 1
+      },
+      {
+        "id": "topic_04_02",
+        "code": "TIPOS",
+        "title": "Tipos de Lances",
+        "content": "**1. Lance Livre**: Qualquer valor, sem restrições\n\n**2. Lance Fixo**: Valor pré-determinado pela administradora\n\n**3. Lance Embutido**: Já incluído no plano (ex: Premium)\n\n**4. Lance Limitado**: Valor máximo estabelecido\n\n**5. Lance Quitação**: Valor que quita o saldo devedor\n\n**6. Lance Investidor**: Para quem já foi contemplado\n\n**7. Lance Fidelidade**: Desconto para consorciados fiéis\n\n**Regra**: Cada grupo pode ter regras específicas sobre quais tipos de lance são aceitos.",
+        "order": 2
+      },
+      {
+        "id": "topic_04_03",
+        "code": "REGRAS",
+        "title": "Regras de Lances",
+        "content": "**Prazo de Pagamento**: Conforme regra do grupo (geralmente 30 a 60 dias)\n\n**Suspensão**: Se não pagar o lance no prazo, a contemplação pode ser cancelada\n\n**Cota Reserva**: Alguns grupos permitem manter uma cota reserva mesmo após contemplação\n\n**Importante**: É vedado prometer contemplação. O lance aumenta a chance, mas não garante.",
+        "order": 3
+      }
+    ]
+  },
+  {
+    "id": "mod_05",
+    "code": "CONTEMPLACAO",
+    "title": "Contemplação",
+    "description": "Como funciona a apuração e exemplo do grupo Premium 708",
+    "order": 5,
+    "track": "lances",
+    "topics": [
+      {
+        "id": "topic_05_01",
+        "code": "APURACAO",
+        "title": "Como Funciona a Apuração",
+        "content": "A contemplação acontece por:\n\n1. **Sorteio**: Para consorciados que não ofereceram lance\n2. **Lances**: Para consorciados que ofereceram lance (maior lance ganha)\n\n**Ordem de Contemplação**:\n1. Maior lance oferecido\n2. Em caso de empate, sorteio\n3. Consorciados sem lance participam do sorteio\n\n**Importante**: A contemplação é por cota, não por consorciado.",
+        "order": 1
+      },
+      {
+        "id": "topic_05_02",
+        "code": "PREMIUM_708",
+        "title": "Grupo Premium 708 - Exemplo",
+        "content": "O **Grupo Premium 708** é um exemplo de grupo de imóveis com características especiais:\n\n- Parcelas fixas\n- Lance embutido\n- Ordem de contemplação específica\n\n**Modalidades de Contemplação**:\n1. Por lance (maior lance)\n2. Por sorteio (sem lance)\n3. Por antiguidade (conforme regra do grupo)\n\n**Observação**: As regras específicas do grupo 708 devem ser consultadas na tabela do grupo.",
+        "order": 2
+      }
+    ]
+  },
+  {
+    "id": "mod_06",
+    "code": "AUTO",
+    "title": "Segmento Auto",
+    "description": "Regras específicas para consórcio de veículos",
+    "order": 6,
+    "track": "segmentos",
+    "topics": [
+      {
+        "id": "topic_06_01",
+        "code": "REGRAS_GERAIS",
+        "title": "Regras Gerais - Auto",
+        "content": "**Prazos**: Conforme tabela do grupo (geralmente 60 a 180 meses)\n\n**Limites**: Valor máximo conforme tabela do grupo\n\n**Reajuste**: IGPM ou aniversário (conforme plano)\n\n**Bens Usados**: Aceitos conforme regra do grupo\n\n**Máquinas e Implementos**: Regras específicas, podem exigir fiador\n\n**Junção de Cotas**: Permitida conforme regra do grupo\n\n**Fiador**: Exigido em casos específicos (conforme tabela)",
+        "order": 1
+      },
+      {
+        "id": "topic_06_02",
+        "code": "PLANOS",
+        "title": "Planos de Venda - Auto",
+        "content": "**Fácil**: Entrada reduzida\n\n**Normal**: Entrada padrão\n\n**Premium**: Com lance embutido\n\n**Meia Parcela IGPM**: Reajuste diferenciado\n\n**Fácil+LE**: Fácil com lance embutido\n\n**Top**: Plano diferenciado\n\n**Acelera**: Contemplação acelerada\n\n**Importante**: Cada plano tem características específicas. Consulte a tabela do grupo.",
+        "order": 2
+      }
+    ]
+  },
+  {
+    "id": "mod_07",
+    "code": "IMOVEL",
+    "title": "Segmento Imóvel",
+    "description": "Regras específicas para consórcio de imóveis",
+    "order": 7,
+    "track": "segmentos",
+    "topics": [
+      {
+        "id": "topic_07_01",
+        "code": "REGRAS_GERAIS",
+        "title": "Regras Gerais - Imóvel",
+        "content": "**Prazos**: Conforme tabela do grupo (geralmente 120 a 240 meses)\n\n**Limites**: Valor máximo conforme tabela do grupo\n\n**Reajuste**: INCC (Índice Nacional de Custo da Construção)\n\n**Construção**: Permitida conforme regra do grupo\n\n**Terreno + Construção**: Pode haver retenção de valores\n\n**Reforma Estrutural**: Regras específicas\n\n**Premium 708**: Grupo especial com regras próprias",
+        "order": 1
+      },
+      {
+        "id": "topic_07_02",
+        "code": "PLANOS",
+        "title": "Planos de Venda - Imóvel",
+        "content": "**Meia Parcela**: Entrada reduzida\n\n**Normal**: Entrada padrão\n\n**Premium 1%**: Premium com entrada de 1%\n\n**Premium 2%**: Premium com entrada de 2%\n\n**Imóvel 70%**: Financiamento de até 70% do valor\n\n**Acelera**: Contemplação acelerada\n\n**Promocional**: Condições especiais\n\n**Importante**: Cada plano tem características específicas. Consulte a tabela do grupo.",
+        "order": 2
+      }
+    ]
+  },
+  {
+    "id": "mod_08",
+    "code": "OUTROS",
+    "title": "Outros Bens e Serviços",
+    "description": "Regras para outros segmentos",
+    "order": 8,
+    "track": "segmentos",
+    "topics": [
+      {
+        "id": "topic_08_01",
+        "code": "OUTROS_BENS",
+        "title": "Outros Bens",
+        "content": "**Limites**: Conforme tabela do grupo\n\n**Prazos**: Conforme tabela do grupo\n\n**Exigências**: Podem exigir fiador ou garantia conforme o bem\n\n**Exemplos**: Máquinas, equipamentos, embarcações, aeronaves\n\n**Importante**: Cada tipo de bem tem regras específicas. Consulte a tabela do grupo.",
+        "order": 1
+      },
+      {
+        "id": "topic_08_02",
+        "code": "SERVICOS",
+        "title": "Serviços",
+        "content": "**Limites**: Conforme tabela do grupo\n\n**Prazos**: Conforme tabela do grupo\n\n**Nota Fiscal**: Exigida para comprovação\n\n**Renda**: Geralmente exigida renda 4x o valor da parcela\n\n**Fiador/Garantia**: Exigido conforme regra do grupo\n\n**Exemplos**: Viagens, cursos, reformas\n\n**Importante**: Cada serviço tem regras específicas. Consulte a tabela do grupo.",
+        "order": 2
+      }
+    ]
+  },
+  {
+    "id": "mod_09",
+    "code": "INDICES",
+    "title": "Índices de Correção",
+    "description": "INCC, IGPM e teto de reajuste",
+    "order": 9,
+    "track": "operacao",
+    "topics": [
+      {
+        "id": "topic_09_01",
+        "code": "INCC_IGPM",
+        "title": "INCC e IGPM",
+        "content": "**INCC (Índice Nacional de Custo da Construção)**: Usado para imóveis\n\n- Calculado pela FGV\n- Atualização mensal\n- Aplicado nas parcelas de imóveis\n\n**IGPM (Índice Geral de Preços do Mercado)**: Usado para veículos e outros bens\n\n- Calculado pela FGV\n- Atualização mensal\n- Aplicado nas parcelas de veículos\n\n**Importante**: O índice aplicável depende do segmento e do plano escolhido.",
+        "order": 1
+      },
+      {
+        "id": "topic_09_02",
+        "code": "TETO",
+        "title": "Teto de Reajuste",
+        "content": "**Teto de 7%**: Alguns grupos têm teto máximo de reajuste de 7% ao ano\n\n- Mesmo que o índice seja maior, o reajuste fica limitado a 7%\n- Aplicável conforme regra do grupo\n- Protege o consorciado de reajustes excessivos\n\n**Importante**: Nem todos os grupos têm teto. Consulte a tabela do grupo.",
+        "order": 2
+      }
+    ]
+  },
+  {
+    "id": "mod_10",
+    "code": "OPCOES",
+    "title": "Opções Adicionais",
+    "description": "Aumentar/diminuir crédito, múltiplos bens e cartas",
+    "order": 10,
+    "track": "operacao",
+    "topics": [
+      {
+        "id": "topic_10_01",
+        "code": "CREDITO",
+        "title": "Alteração de Crédito",
+        "content": "**Aumentar Crédito**: Permitido conforme regra do grupo\n\n- Pode exigir análise de renda\n- Pode ter custos adicionais\n- Parcelas serão recalculadas\n\n**Diminuir Crédito**: Permitido conforme regra do grupo\n\n- Parcelas serão recalculadas\n- Pode ter restrições\n\n**Importante**: Consulte a tabela do grupo para regras específicas.",
+        "order": 1
+      },
+      {
+        "id": "topic_10_02",
+        "code": "MULTIPLOS",
+        "title": "Múltiplos Bens e Cartas",
+        "content": "**Até 6 Bens**: Um consorciado pode adquirir até 6 bens com uma carta\n\n- Todos os bens devem ser do mesmo segmento\n- Valor total não pode exceder o crédito\n\n**Múltiplas Cartas**: Um consorciado pode usar mais de uma carta de crédito\n\n- Cada carta é independente\n- Cada carta tem seu próprio saldo devedor\n\n**Importante**: Consulte a tabela do grupo para regras específicas.",
+        "order": 2
+      }
+    ]
+  },
+  {
+    "id": "mod_11",
+    "code": "FATURAMENTO",
+    "title": "Faturamento e Análise",
+    "description": "Fluxo pós-contemplação",
+    "order": 11,
+    "track": "operacao",
+    "topics": [
+      {
+        "id": "topic_11_01",
+        "code": "FLUXO",
+        "title": "Fluxo Pós-Contemplação",
+        "content": "Após a contemplação:\n\n1. **Análise de Documentos**: Verificação de documentos e comprovação de renda\n2. **Vistoria**: Quando aplicável (imóveis, veículos usados)\n3. **Aprovação**: Liberação do crédito\n4. **Faturamento**: Emissão da carta de crédito\n5. **Pagamento ao Fornecedor**: Transferência do valor\n\n**Importante**: O processo pode levar alguns dias. O consorciado deve estar com documentos em dia.",
+        "order": 1
+      },
+      {
+        "id": "topic_11_02",
+        "code": "ANALISE",
+        "title": "Análise e Comprovação",
+        "content": "**Comprovação de Renda**:\n\n- Na aquisição: pode não ser exigida (depende do plano)\n- Pós-contemplação: geralmente exigida\n- Documentos: holerite, declaração de IR, extrato bancário\n\n**Vistoria**:\n\n- Imóveis: sempre exigida\n- Veículos usados: geralmente exigida\n- Outros bens: conforme regra do grupo\n\n**Importante**: A análise é feita pela administradora. O consorciado deve fornecer documentos verdadeiros.",
+        "order": 2
+      }
+    ]
+  },
+  {
+    "id": "mod_12",
+    "code": "TRANSFERENCIA",
+    "title": "Transferência de Cotas",
+    "description": "Regras para transferência antes e depois da contemplação",
+    "order": 12,
+    "track": "operacao",
+    "topics": [
+      {
+        "id": "topic_12_01",
+        "code": "ANTES_DEPOIS",
+        "title": "Transferência Antes e Depois",
+        "content": "**Antes da Contemplação**:\n\n- Permitida conforme regra do grupo\n- Pode ter custos (taxa de transferência)\n- Novo consorciado assume os direitos e obrigações\n\n**Depois da Contemplação**:\n\n- Mais restritiva\n- Pode exigir aprovação da administradora\n- Novo consorciado assume o saldo devedor\n\n**Importante**: Consulte a tabela do grupo para regras específicas.",
+        "order": 1
+      },
+      {
+        "id": "topic_12_02",
+        "code": "DOCUMENTOS",
+        "title": "Documentos e Custos",
+        "content": "**Documentos Necessários**:\n\n- Contrato de transferência\n- Documentos do cedente e cessionário\n- Comprovação de renda (quando exigida)\n\n**Custos**:\n\n- Taxa de transferência (conforme tabela)\n- Pode haver outros custos\n\n**Com/Sem Bem**:\n\n- Com bem: transferência do bem junto com a cota\n- Sem bem: transferência apenas da cota\n\n**Importante**: Todos os documentos devem ser autênticos.",
+        "order": 2
+      }
+    ]
+  },
+  {
+    "id": "mod_13",
+    "code": "SUBSTITUICAO",
+    "title": "Substituição de Bens e Garantia",
+    "description": "Regras para substituição e garantia mínima",
+    "order": 13,
+    "track": "operacao",
+    "topics": [
+      {
+        "id": "topic_13_01",
+        "code": "SUBSTITUICAO",
+        "title": "Substituição de Bens",
+        "content": "**Permitida**: Conforme regra do grupo\n\n- Pode ser feita uma vez ou mais (conforme regra)\n- Pode ter custos (taxa de substituição)\n- Novo bem deve ser do mesmo segmento\n\n**Restrições**:\n\n- Valor do novo bem não pode ser muito diferente\n- Pode exigir análise\n\n**Importante**: Consulte a tabela do grupo para regras específicas.",
+        "order": 1
+      },
+      {
+        "id": "topic_13_02",
+        "code": "GARANTIA",
+        "title": "Garantia Mínima",
+        "content": "**Regra do Mínimo 30%**:\n\n- O valor da garantia (entrada + lance) deve ser no mínimo 30% do saldo devedor\n- Aplicável em casos específicos\n- Protege a administradora\n\n**Exemplo**:\n\n- Saldo devedor: R$ 200.000\n- Garantia mínima: R$ 60.000 (30%)\n- Se a garantia for menor, pode ser exigido fiador ou garantia adicional\n\n**Importante**: Consulte a tabela do grupo para regras específicas.",
+        "order": 2
+      }
+    ]
+  },
+  {
+    "id": "mod_14",
+    "code": "TAXAS",
+    "title": "Taxas e Custos",
+    "description": "Taxas de transferência, substituição, fiador e outras",
+    "order": 14,
+    "track": "operacao",
+    "topics": [
+      {
+        "id": "topic_14_01",
+        "code": "TIPOS",
+        "title": "Tipos de Taxas",
+        "content": "**Taxa de Transferência**: Cobrada na transferência de cota\n\n**Taxa de Substituição**: Cobrada na substituição de bem\n\n**Taxa de Fiador**: Cobrada quando é exigido fiador\n\n**Taxa de Vistoria/Análise**: Cobrada em vistorias e análises\n\n**Taxa de Gravame**: Cobrada para registro de gravame\n\n**Importante**: Todas as taxas devem estar na tabela do grupo. É vedado cobrar taxas não previstas.",
+        "order": 1
+      },
+      {
+        "id": "topic_14_02",
+        "code": "VALORES",
+        "title": "Valores e Regras",
+        "content": "**Valores**: Conforme tabela do grupo\n\n- Podem ser valores fixos ou percentuais\n- Devem estar claramente informados\n\n**Regras**:\n\n- Taxas devem ser informadas antes da operação\n- Não podem ser cobradas taxas não previstas\n- Consorciado deve estar ciente de todos os custos\n\n**Importante**: Sempre consulte a tabela do grupo antes de informar valores.",
+        "order": 2
+      }
+    ]
+  },
+  {
+    "id": "mod_15",
+    "code": "LANCE_CREDITO",
+    "title": "Lances e Crédito",
+    "description": "Sobra de crédito e amortização",
+    "order": 15,
+    "track": "operacao",
+    "topics": [
+      {
+        "id": "topic_15_01",
+        "code": "SOBRA",
+        "title": "Sobra de Crédito",
+        "content": "**O que é**: Quando o valor do bem é menor que o crédito disponível\n\n**O que acontece**:\n\n- A sobra pode ser usada para outro bem (conforme regra)\n- Pode ser devolvida (conforme regra)\n- Pode ser mantida como crédito futuro\n\n**Importante**: Consulte a tabela do grupo para regras específicas sobre sobra de crédito.",
+        "order": 1
+      },
+      {
+        "id": "topic_15_02",
+        "code": "AMORTIZACAO",
+        "title": "Amortização de Parcelas",
+        "content": "**Regra das 3 Parcelas**:\n\n- Quando contemplado por lance, pode haver amortização de 3 parcelas\n- Aplicável conforme regra do grupo\n- Reduz o número de parcelas restantes\n\n**Exemplo**:\n\n- Saldo devedor: R$ 150.000\n- Parcela: R$ 1.000\n- Amortização: 3 parcelas = R$ 3.000\n- Novo saldo: R$ 147.000\n\n**Importante**: Consulte a tabela do grupo para confirmar se aplica.",
+        "order": 2
+      }
+    ]
+  },
+  {
+    "id": "mod_16",
+    "code": "FGTS",
+    "title": "FGTS",
+    "description": "Uso do FGTS em lances, amortização e complementação",
+    "order": 16,
+    "track": "operacao",
+    "topics": [
+      {
+        "id": "topic_16_01",
+        "code": "LANCE",
+        "title": "FGTS em Lance",
+        "content": "**Permitido**: FGTS pode ser usado para pagar lance\n\n- Deve seguir regras da Caixa Econômica Federal\n- Pode ter limitações\n- Processo pode levar alguns dias\n\n**Importante**: Consulte as regras da CEF e da administradora.",
+        "order": 1
+      },
+      {
+        "id": "topic_16_02",
+        "code": "AMORTIZACAO",
+        "title": "FGTS em Amortização/Liquidação",
+        "content": "**Amortização**: FGTS pode ser usado para amortizar parcelas\n\n- Reduz o saldo devedor\n- Reduz o número de parcelas\n\n**Liquidação**: FGTS pode ser usado para quitar o saldo devedor\n\n- Quita todas as parcelas restantes\n- Libera o bem\n\n**Importante**: Consulte as regras da CEF e da administradora.",
+        "order": 2
+      },
+      {
+        "id": "topic_16_03",
+        "code": "COMPLEMENTACAO",
+        "title": "Complementação e Abatimento",
+        "content": "**Complementação**: FGTS pode complementar valores\n\n- Exemplo: complementar entrada\n- Exemplo: complementar lance\n\n**Abatimento de Prestações**: FGTS pode ser usado para abater prestações\n\n- Reduz o valor das parcelas\n- Ou reduz o número de parcelas\n\n**Importante**: Consulte as regras da CEF e da administradora.",
+        "order": 3
+      }
+    ]
+  },
+  {
+    "id": "mod_17",
+    "code": "QUITACAO",
+    "title": "Quitação de Financiamento",
+    "description": "Regras para quitação sem dupla alienação",
+    "order": 17,
+    "track": "operacao",
+    "topics": [
+      {
+        "id": "topic_17_01",
+        "code": "DUPLA_ALIENACAO",
+        "title": "Evitar Dupla Alienação",
+        "content": "**O que é Dupla Alienação**:\n\n- Quando um bem já está alienado (financiado) e é usado como garantia em outro financiamento\n- É proibido pela legislação\n\n**Como Evitar**:\n\n- Verificar se o bem já está alienado\n- Não usar bem alienado como garantia\n- Quitar financiamento anterior antes de usar o bem\n\n**Importante**: Sempre verificar a situação do bem antes de usar como garantia.",
+        "order": 1
+      },
+      {
+        "id": "topic_17_02",
+        "code": "PROCESSO",
+        "title": "Processo de Quitação",
+        "content": "**Passos**:\n\n1. Verificar saldo devedor do financiamento\n2. Solicitar quitação à instituição financeira\n3. Receber documento de quitação\n4. Registrar a quitação no cartório\n5. Liberar o bem para uso\n\n**Importante**: O processo pode levar alguns dias. O consorciado deve estar ciente dos prazos.",
+        "order": 2
+      }
+    ]
+  },
+  {
+    "id": "mod_18",
+    "code": "DESISTENCIA",
+    "title": "Desistência e Inadimplência",
+    "description": "Cancelamento, multas e renegociação",
+    "order": 18,
+    "track": "operacao",
+    "topics": [
+      {
+        "id": "topic_18_01",
+        "code": "DESISTENCIA",
+        "title": "Desistência e Cancelamento",
+        "content": "**Desistência**: Consorciado pode desistir do consórcio\n\n- Pode ter multa (conforme regra do grupo)\n- Pode ter devolução parcial dos valores pagos\n- Processo conforme regra do grupo\n\n**Grupo de Cancelados**: Consorciados que desistiram ou foram cancelados\n\n- Podem ser reagrupados\n- Podem ter condições especiais\n\n**Importante**: Consulte a tabela do grupo para regras específicas.",
+        "order": 1
+      },
+      {
+        "id": "topic_18_02",
+        "code": "INADIMPLENCIA",
+        "title": "Inadimplência",
+        "content": "**Atraso de Parcelas**:\n\n- Multa e juros conforme regra do grupo\n- Pode levar à suspensão da cota\n- Pode levar ao cancelamento\n\n**Regras de Atraso**:\n\n- Prazo de tolerância (conforme regra)\n- Multa por atraso\n- Juros por atraso\n- Suspensão após X parcelas em atraso\n\n**Renegociação**:\n\n- Pode ser permitida conforme regra do grupo\n- Pode ter condições especiais\n\n**Importante**: Consulte a tabela do grupo para regras específicas.",
+        "order": 2
+      }
+    ]
+  },
+  {
+    "id": "mod_19",
+    "code": "VEDACOES",
+    "title": "Vedações ao Representante",
+    "description": "O que o representante NÃO pode fazer",
+    "order": 19,
+    "track": "compliance",
+    "topics": [
+      {
+        "id": "topic_19_01",
+        "code": "PROIBICOES",
+        "title": "Principais Proibições",
+        "content": "**É VEDADO ao Representante**:\n\n1. **Prometer Contemplação**: Nunca prometer que o consorciado será contemplado\n2. **Cobrar Valores Extras**: Não pode cobrar valores além dos previstos na tabela\n3. **Emitir Boletos**: Não pode emitir boletos (só a administradora)\n4. **Garantir Aprovação**: Não pode garantir aprovação de crédito\n5. **Alterar Documentos**: Não pode alterar ou falsificar documentos\n6. **Ocultar Informações**: Deve informar todos os custos e condições\n\n**Importante**: Essas proibições são sérias e podem levar à exclusão do representante.",
+        "order": 1
+      },
+      {
+        "id": "topic_19_02",
+        "code": "CHECKLIST",
+        "title": "Checklist de Frases Proibidas",
+        "content": "**NUNCA DIGA**:\n\n- \"Você será contemplado\"\n- \"Garanto sua contemplação\"\n- \"Com esse lance você ganha\"\n- \"É só pagar que aprova\"\n- \"Não precisa comprovar renda\" (quando precisa)\n- \"Pode pagar depois\" (quando não pode)\n- \"Não tem taxa\" (quando tem)\n\n**SEMPRE DIGA**:\n\n- \"O lance aumenta a chance, mas não garante\"\n- \"A contemplação é por sorteio ou lance\"\n- \"Consulte a tabela do grupo\"\n- \"Depende da análise da administradora\"\n\n**Importante**: Use sempre linguagem clara e honesta.",
+        "order": 2
+      }
+    ]
+  }
+]

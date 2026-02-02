@@ -1,5 +1,8 @@
+'use client'
+
 import Image from 'next/image'
 import Link from 'next/link'
+import { useState } from 'react'
 
 interface LogoProps {
   variant?: 'default' | 'white' | 'icon'
@@ -14,6 +17,8 @@ export default function Logo({
   className = '',
   href = '/dashboard'
 }: LogoProps) {
+  const [imageError, setImageError] = useState(false)
+  
   const sizeClasses = {
     sm: 'h-8 w-auto',
     md: 'h-12 w-auto',
@@ -21,30 +26,25 @@ export default function Logo({
   }
 
   const logoPath = variant === 'white' 
-    ? '/images/logo/logo-white.svg'
+    ? '/images/logo/Camada 3.png'
     : variant === 'icon'
-    ? '/images/logo/logo-icon.svg'
-    : '/images/logo/logo.svg'
+    ? '/images/logo/Camada 3.png'
+    : '/images/logo/Camada 3.png'
 
   const logoElement = (
     <div className={`${sizeClasses[size]} ${className} relative`}>
-      <Image
-        src={logoPath}
-        alt="Prospere Consórcios"
-        fill
-        className="object-contain"
-        priority
-        onError={(e) => {
-          // Fallback se a imagem não existir
-          const target = e.target as HTMLImageElement
-          target.style.display = 'none'
-          if (target.parentElement) {
-            target.parentElement.innerHTML = `
-              <span class="text-2xl font-bold text-prospere-red">PROSPERE</span>
-            `
-          }
-        }}
-      />
+      {imageError ? (
+        <span className="text-2xl font-bold text-prospere-red">PROSPERE</span>
+      ) : (
+        <Image
+          src={logoPath}
+          alt="Prospere Consórcios"
+          fill
+          className="object-contain"
+          priority
+          onError={() => setImageError(true)}
+        />
+      )}
     </div>
   )
 

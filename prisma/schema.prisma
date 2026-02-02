@@ -10,32 +10,14 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
-enum UserRole {
-  ALUNO
-  GESTOR
-}
-
-enum QuestionType {
-  MULTIPLE_CHOICE
-  TRUE_FALSE
-  ORDERING
-  SCENARIO
-  COMPLETE_SENTENCE
-}
-
-enum Difficulty {
-  EASY
-  MEDIUM
-  HARD
-  EXPERT
-}
+// SQLite doesn't support enums, using String instead
 
 model User {
   id            String    @id @default(cuid())
   email         String    @unique
   name          String
   password      String
-  role          UserRole  @default(ALUNO)
+  role          String    @default("ALUNO") // ALUNO or GESTOR
   level         Int       @default(1)
   totalPoints   Int       @default(0)
   createdAt     DateTime  @default(now())
@@ -78,14 +60,14 @@ model LessonTopic {
 model Question {
   id            String       @id @default(cuid())
   moduleId      String
-  type          QuestionType
+  type          String    // MULTIPLE_CHOICE, TRUE_FALSE, ORDERING, SCENARIO, COMPLETE_SENTENCE
   question      String
   options       String?      // JSON array for multiple choice
   correctAnswer String       // JSON for complex answers
   explanation   String
   reference     String?      // PDF reference
   tags          String?      // JSON array
-  difficulty    Difficulty   @default(MEDIUM)
+  difficulty    String       @default("MEDIUM") // EASY, MEDIUM, HARD, EXPERT
   order         Int
   createdAt     DateTime     @default(now())
   updatedAt     DateTime     @updatedAt
