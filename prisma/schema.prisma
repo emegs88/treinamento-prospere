@@ -1,0 +1,170 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  ALUNO
+  GESTOR
+}
+
+enum QuestionType {
+  MULTIPLE_CHOICE
+  TRUE_FALSE
+  ORDERING
+  SCENARIO
+  COMPLETE_SENTENCE
+}
+
+enum Difficulty {
+  EASY
+  MEDIUM
+  HARD
+  EXPERT
+}
+
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  name          String
+  password      String
+  role          UserRole  @default(ALUNO)
+  level         Int       @default(1)
+  totalPoints   Int       @default(0)
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  
+  attempts      Attempt[]
+  notes         Note[]
+  reviewSchedules ReviewSchedule[]
+  badges        UserBadge[]
+}
+
+model Module {
+  id          String   @id @default(cuid())
+  code        String   @unique
+  title       String
+  description String?
+  order       Int
+  track       String   // "fundamentos", "lances", "segmentos", "operacao", "compliance"
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  
+  topics      LessonTopic[]
+  questions   Question[]
+}
+
+model LessonTopic {
+  id          String   @id @default(cuid())
+  moduleId    String
+  code        String
+  title       String
+  content     String   // markdown content
+  order       Int
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  
+  module      Module   @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  notes       Note[]
+}
+
+model Question {
+  id            String       @id @default(cuid())
+  moduleId      String
+  type          QuestionType
+  question      String
+  options       String?      // JSON array for multiple choice
+  correctAnswer String       // JSON for complex answers
+  explanation   String
+  reference     String?      // PDF reference
+  tags          String?      // JSON array
+  difficulty    Difficulty   @default(MEDIUM)
+  order         Int
+  createdAt     DateTime     @default(now())
+  updatedAt     DateTime     @updatedAt
+  
+  module        Module       @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  attempts      Attempt[]
+  reviewSchedules ReviewSchedule[]
+}
+
+model Attempt {
+  id          String   @id @default(cuid())
+  userId      String
+  questionId  String
+  answer      String   // JSON
+  isCorrect   Boolean
+  timeSpent   Int      // seconds
+  createdAt   DateTime @default(now())
+  
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  question    Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  
+  @@index([userId])
+  @@index([questionId])
+  @@index([createdAt])
+}
+
+model Note {
+  id          String   @id @default(cuid())
+  userId      String
+  topicId     String
+  content     String   // markdown
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  topic       LessonTopic @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  
+  @@unique([userId, topicId])
+  @@index([userId])
+}
+
+model ReviewSchedule {
+  id            String   @id @default(cuid())
+  userId        String
+  questionId    String
+  nextReviewAt  DateTime
+  intervalDays  Int      @default(1)
+  easeFactor    Float    @default(2.5)
+  reviewCount   Int      @default(0)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  question      Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  
+  @@unique([userId, questionId])
+  @@index([userId, nextReviewAt])
+}
+
+model Badge {
+  id          String   @id @default(cuid())
+  code        String   @unique
+  name        String
+  description String
+  icon        String?
+  createdAt   DateTime @default(now())
+  
+  users       UserBadge[]
+}
+
+model UserBadge {
+  id        String   @id @default(cuid())
+  userId    String
+  badgeId   String
+  earnedAt  DateTime @default(now())
+  
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  badge     Badge    @relation(fields: [badgeId], references: [id], onDelete: Cascade)
+  
+  @@unique([userId, badgeId])
+  @@index([userId])
+}
